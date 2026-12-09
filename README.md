@@ -31,13 +31,13 @@ A team system that researches insurance-defense law firms, scores them against a
 ## Skills & Tools
 
 **AI & Agentic Systems**  
-Agentic AI · Generative AI · Machine Learning · Human-in-the-Loop AI
+Agentic AI · Generative AI · Machine Learning · AI Workflow Design
 
-**Business & Data**  
-Business Analysis · Data Analytics · Business Intelligence · Decision Support · Market Intelligence
+**Business & Analytics**  
+Business Analysis · Business Intelligence · Data Analytics · Decision Support
 
 **Tools & Technologies**  
-Python · SQL · n8n · OpenAI API · PostgreSQL/Supabase · REST APIs · Google APIs · Git/GitHub
+Python · SQL · Tableau · n8n · OpenAI API · PostgreSQL/Supabase · REST & Google APIs · Git/GitHub
 
 ## What I Build
 
